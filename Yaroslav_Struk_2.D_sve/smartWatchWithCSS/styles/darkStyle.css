@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body, html{
+    background-color: #0A1A32;
+    color: #FFF;
+}
+main{
+    margin-top: 60px;
+    margin-right: 92px;
+    margin-left: 200px;
+}
+header{
+    height: 56px;
+}
+
+.logo{
+    height: auto;
+    width: 228px;
+}
+nav{
+    display: flex;
+    display: inherit;
+    align-items: flex-end;
+    column-gap: 48px;
+}
+a{
+    color: #FFF;
+    text-decoration: none;
+}
+.flex{
+    display: flex;
+    justify-content: space-between;
+}
+.hero{
+    margin-top: 11px;
+}
+.btn{
+    display: inline-block;
+    padding: 5px 5px;
+    margin: 10px 10px;
+    color: white;
+    background-color: red;
+}
+.switch{
+    display: inline-block;
+    padding: 5px 5px;
+    margin: 10px 10px;
+    background-color: gray;
+}

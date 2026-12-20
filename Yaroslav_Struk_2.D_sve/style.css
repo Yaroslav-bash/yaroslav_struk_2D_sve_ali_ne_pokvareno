@@ -1,0 +1,9 @@
+.btn{
+    color: rgb(187, 172, 172);
+    background-color: rgb(28, 51, 41);
+    padding: 10px 20px;
+    border: 2px solid rgb(14, 59, 46);
+    border-radius: 10%;
+    display: inline-block;
+    margin: 5px;
+}
